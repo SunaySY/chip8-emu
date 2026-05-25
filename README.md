@@ -11,7 +11,7 @@ make
 ## Run
 
 ```bash
-./chip8 /home/sunay/chip8-emu/roms/IBM.ch8
+./chip8 path/to/rom.ch8
 ```
 
 ## How It Works
